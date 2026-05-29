@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Notes</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <aside id="sidebar">
+    <h2>My Notes</h2>
+    <ul id="notes-list"></ul>
+  </aside>
+
+  <main id="main">
+    <div id="editor-card">
+      <input id="note-title" type="text" placeholder="Title" autocomplete="off">
+      <textarea id="note-body" placeholder="Take a note…"></textarea>
+      <div id="editor-footer">
+        <span id="editing-label"></span>
+        <div id="editor-actions">
+          <button id="cancel-btn" class="hidden">Cancel</button>
+          <button id="save-btn">Save</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
