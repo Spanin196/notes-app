@@ -1,0 +1,27 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editor directories
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Sensitive / environment files
+.env
+.env.*
+*.pem
+*.key
+*.p12
+secrets.*
+
+# Logs
+*.log
+logs/
+
+# Temp / OS files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
