@@ -42,8 +42,14 @@ function renderSidebar() {
     editBtn.textContent = 'Edit';
     editBtn.addEventListener('click', () => startEdit(note.id));
 
+    const deleteBtn = document.createElement('button');
+    deleteBtn.className = 'delete-btn';
+    deleteBtn.textContent = 'Delete';
+    deleteBtn.addEventListener('click', () => deleteNote(note.id));
+
     li.appendChild(preview);
     li.appendChild(editBtn);
+    li.appendChild(deleteBtn);
     list.appendChild(li);
   });
 }
@@ -90,6 +96,13 @@ function saveNote() {
   persistNotes();
   renderSidebar();
   resetEditor();
+}
+
+function deleteNote(id) {
+  notes = notes.filter(n => n.id !== id);
+  if (editingId === id) resetEditor();
+  persistNotes();
+  renderSidebar();
 }
 
 function resetEditor() {

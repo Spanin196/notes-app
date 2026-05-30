@@ -101,6 +101,23 @@ body {
   border-color: #1a73e8;
 }
 
+.delete-btn {
+  flex-shrink: 0;
+  padding: 4px 10px;
+  font-size: 0.75rem;
+  background: transparent;
+  border: 1px solid #dadce0;
+  border-radius: 4px;
+  cursor: pointer;
+  color: #d93025;
+  transition: background 0.15s;
+}
+
+.delete-btn:hover {
+  background: #fce8e6;
+  border-color: #d93025;
+}
+
 /* ── Main ────────────────────────────────────────────────────── */
 
 #main {
