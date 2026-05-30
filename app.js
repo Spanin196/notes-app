@@ -140,7 +140,21 @@ function escapeHtml(str) {
     .replace(/"/g, '&quot;');
 }
 
+// ── Theme ─────────────────────────────────────────────────────
+
+function applyTheme(dark) {
+  document.body.classList.toggle('dark', dark);
+  document.getElementById('theme-toggle').textContent = dark ? 'Light' : 'Dark';
+}
+
+document.getElementById('theme-toggle').addEventListener('click', () => {
+  const dark = !document.body.classList.contains('dark');
+  localStorage.setItem('theme', dark ? 'dark' : 'light');
+  applyTheme(dark);
+});
+
 // ── Init ──────────────────────────────────────────────────────
 
+applyTheme(localStorage.getItem('theme') === 'dark');
 loadNotes();
 renderSidebar();
