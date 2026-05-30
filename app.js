@@ -73,7 +73,11 @@ function saveNote() {
   const title = document.getElementById('note-title').value.trim();
   const body = document.getElementById('note-body').value.trim();
 
-  if (!title && !body) return;
+  if (!title && !body) {
+    document.getElementById('save-error').classList.remove('hidden');
+    return;
+  }
+  document.getElementById('save-error').classList.add('hidden');
 
   if (editingId) {
     const note = notes.find(n => n.id === editingId);
@@ -112,6 +116,7 @@ function resetEditor() {
   document.getElementById('editing-label').textContent = '';
   document.getElementById('save-btn').textContent = 'Save';
   document.getElementById('cancel-btn').classList.add('hidden');
+  document.getElementById('save-error').classList.add('hidden');
 }
 
 // ── Events ────────────────────────────────────────────────────

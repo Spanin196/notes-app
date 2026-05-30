@@ -164,6 +164,12 @@ body {
   background: transparent;
 }
 
+#save-error {
+  padding: 6px 20px;
+  font-size: 0.8rem;
+  color: #d93025;
+}
+
 #editor-footer {
   display: flex;
   align-items: center;
