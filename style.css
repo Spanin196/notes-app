@@ -219,3 +219,13 @@ body {
 .hidden {
   display: none !important;
 }
+
+#shortcuts-hint {
+  position: fixed;
+  top: 14px;
+  right: 18px;
+  font-size: 0.8rem;
+  color: #3c4043;
+  z-index: 9999;
+  pointer-events: none;
+}
